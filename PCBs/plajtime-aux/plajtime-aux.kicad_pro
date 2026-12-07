@@ -54,19 +54,19 @@
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
-          "fill_mode": 1,
-          "hatch_gap": 0.5,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
-          "hatch_thickness": 0.25,
+          "hatch_thickness": 1.0,
           "min_clearance": 0.2,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 2,
+          "pad_connection": 1,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.25,
-          "thermal_relief_spoke_width": 0.25
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
         }
       },
       "diff_pair_dimensions": [
@@ -158,7 +158,7 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
-        "min_through_hole_diameter": 0.1,
+        "min_through_hole_diameter": 0.15,
         "min_track_width": 0.08,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.3,
@@ -214,6 +214,7 @@
       ],
       "track_widths": [
         0.0,
+        0.0,
         0.08,
         0.15,
         0.2,
@@ -254,10 +255,6 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.3,
-          "drill": 0.1
-        },
-        {
           "diameter": 0.35,
           "drill": 0.15
         },
@@ -266,7 +263,7 @@
           "drill": 0.2
         },
         {
-          "diameter": 0.55,
+          "diameter": 0.5,
           "drill": 0.3
         },
         {
@@ -513,7 +510,6 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
-      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -726,16 +722,16 @@
       {
         "filename": "plajtime-aux.kicad_sch",
         "name": "plajtime-aux",
-        "uuid": "4927e521-23d4-4b4c-83b6-f3b54e580c82"
+        "uuid": "00000000-0000-0000-0000-000000000000"
       }
     ],
-    "used_designators": "#PWR13-17,#PWR22-23,#PWR51-52,#PWR56,#PWR89,C9,IC1,J3,J10",
+    "used_designators": "U3",
     "variants": []
   },
   "sheets": [
     [
       "4927e521-23d4-4b4c-83b6-f3b54e580c82",
-      "plajtime-aux"
+      "Root"
     ]
   ],
   "text_variables": {},

@@ -6,7 +6,7 @@
 	(property "Reference" "REF**"
 		(at -0.02 -4.41 0)
 		(layer "F.SilkS")
-		(uuid "0dc0c11c-72c8-47f4-bf29-5c4f9be62691")
+		(uuid "439e2175-38d1-4936-9d49-b576e46d5ebd")
 		(effects
 			(font
 				(size 1 1)
@@ -17,7 +17,7 @@
 	(property "Value" "TouchSlider-5_25.2314x4.2mm"
 		(at -0.02 -3.11 0)
 		(layer "F.Fab")
-		(uuid "a176fadb-da0e-4620-8020-975712e712db")
+		(uuid "7906276f-a2f9-45cc-976b-1929a15ab0d4")
 		(effects
 			(font
 				(size 1 1)
@@ -29,7 +29,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "411b0b81-f394-4ed6-971f-48e8deb1b54c")
+		(uuid "866f8d6e-cc5c-46b6-bf6f-a0eb465aa714")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -40,7 +40,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "886e7afc-d5ae-42a8-8fa9-ad3127447a29")
+		(uuid "5e96ffe4-294f-483a-b7d8-6f9aad966053")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,12 +59,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "fb2d1802-bc12-4973-ad48-0a712425b6ab")
+		(uuid "723b7062-5447-474d-b5cf-85b5f90fd847")
 	)
 	(pad "1" smd custom
 		(at -10.800272 0.000001)
 		(size 3.538564 3.538564)
-		(layers "F.Cu" "F.Mask")
+		(layers "F.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -90,12 +90,12 @@
 				(fill yes)
 			)
 		)
-		(uuid "ea43573c-7b4c-451f-9019-ab8db526f78d")
+		(uuid "9aa44544-ac54-4e92-a5c6-c089ea0582f2")
 	)
 	(pad "2" smd custom
 		(at -5.04628 -1.05)
 		(size 2.12314 2.1)
-		(layers "F.Cu" "F.Mask")
+		(layers "F.Cu")
 		(thermal_bridge_angle 45)
 		(options
 			(clearance outline)
@@ -111,12 +111,12 @@
 				(fill yes)
 			)
 		)
-		(uuid "f234e25b-dba7-41c3-91eb-5485d02152a9")
+		(uuid "5e4d17dc-ee4c-487d-8480-aa0c0a4f9605")
 	)
 	(pad "3" smd custom
 		(at 0 -1.05)
 		(size 2.12314 2.1)
-		(layers "F.Cu" "F.Mask")
+		(layers "F.Cu")
 		(thermal_bridge_angle 45)
 		(options
 			(clearance outline)
@@ -132,12 +132,12 @@
 				(fill yes)
 			)
 		)
-		(uuid "19d3b8f2-da45-42bd-b81d-f96730137aea")
+		(uuid "12d01859-6b9d-495e-b2f5-c269eb4797c2")
 	)
 	(pad "4" smd custom
 		(at 5.04628 -1.05)
 		(size 2.12314 2.1)
-		(layers "F.Cu" "F.Mask")
+		(layers "F.Cu")
 		(thermal_bridge_angle 45)
 		(options
 			(clearance outline)
@@ -153,12 +153,12 @@
 				(fill yes)
 			)
 		)
-		(uuid "d986a30e-058c-4393-a84f-a8c3cffc8cfc")
+		(uuid "c0364744-1f0c-42c5-9f15-5a36d8408f6d")
 	)
 	(pad "5" smd custom
 		(at 10.800273 0)
 		(size 2.38021 2.38021)
-		(layers "F.Cu" "F.Mask")
+		(layers "F.Cu")
 		(options
 			(clearance outline)
 			(anchor circle)
@@ -184,7 +184,7 @@
 				(fill yes)
 			)
 		)
-		(uuid "4731833b-0fdb-4737-8d32-ded71545d036")
+		(uuid "4ba1ce0a-e234-4f41-b7d6-682ebe699450")
 	)
 	(embedded_fonts no)
 )
