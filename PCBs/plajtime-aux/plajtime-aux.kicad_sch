@@ -3750,8 +3750,8 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C18164334"
-			(at 40.64 82.55 90)
+		(property "Mouser" "603-RC0201FR-07470RL"
+			(at 40.64 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4303,7 +4303,7 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C541236"
+		(property "Mouser" "81-GRM033Z71C104ME4D"
 			(at 163.83 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -4630,8 +4630,8 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C18164334"
-			(at 45.72 85.09 90)
+		(property "Mouser" "603-RC0201FR-07470RL"
+			(at 45.72 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4801,7 +4801,7 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C541236"
+		(property "Mouser" "81-GRM0335C1H101JA1D"
 			(at 86.36 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -5075,7 +5075,7 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C541236"
+		(property "Mouser" "81-GRM0335C1H101JA1D"
 			(at 113.03 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5644,18 +5644,7 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C3652707"
-			(at 180.34 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser" ""
+		(property "Mouser" "538-505070-0822"
 			(at 180.34 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6154,8 +6143,8 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C18164334"
-			(at 40.64 87.63 90)
+		(property "Mouser" "603-RC0201FR-07470RL"
+			(at 40.64 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,8 +6233,8 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C18164334"
-			(at 45.72 90.17 90)
+		(property "Mouser" "603-RC0201FR-07470RL"
+			(at 45.72 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6415,7 +6404,7 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C161494"
+		(property "Mouser" "81-GRM033Z71C104ME4D"
 			(at 195.58 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6508,7 +6497,7 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C541236"
+		(property "Mouser" "81-GRM0335C1H101JA1D"
 			(at 139.7 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6834,8 +6823,8 @@
 				)
 			)
 		)
-		(property "Height" "0.87"
-			(at 153.67 528.27 0)
+		(property "Mouser" "78-VEML6030"
+			(at 132.08 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6843,55 +6832,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "78-VEML6030"
-			(at 153.67 628.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Vishay-Semiconductors/VEML6030?qs=oeTp6q%252Bm7GMZCCnCKRrv4g%3D%3D"
-			(at 153.67 728.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Vishay"
-			(at 153.67 828.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "VEML6030"
-			(at 153.67 928.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
 			)
 		)
 		(pin "3"
@@ -6985,8 +6925,8 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C18164334"
-			(at 40.64 92.71 90)
+		(property "Mouser" "603-RC0201FR-07470RL"
+			(at 40.64 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7076,7 +7016,7 @@
 				)
 			)
 		)
-		(property "Mouser" "724-DA7280-00V42"
+		(property "Mouser" "724-DA7280-00FV2"
 			(at 220.98 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7199,7 +7139,7 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C23733"
+		(property "Mouser" "810-C1005X5R1A475KBC"
 			(at 153.67 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7370,7 +7310,7 @@
 				)
 			)
 		)
-		(property "LCSC_Part" "C161494"
+		(property "Mouser" "81-GRM033Z71C104ME4D"
 			(at 46.99 128.27 0)
 			(hide yes)
 			(show_name no)

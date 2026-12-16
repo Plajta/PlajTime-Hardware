@@ -510,6 +510,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -646,12 +647,6 @@
         },
         {
           "group_by": false,
-          "label": "LCSC_Part",
-          "name": "LCSC_Part",
-          "show": true
-        },
-        {
-          "group_by": false,
           "label": "Mouser",
           "name": "Mouser",
           "show": true
@@ -722,7 +717,7 @@
       {
         "filename": "plajtime-aux.kicad_sch",
         "name": "plajtime-aux",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "4927e521-23d4-4b4c-83b6-f3b54e580c82"
       }
     ],
     "used_designators": "U3",
@@ -731,7 +726,7 @@
   "sheets": [
     [
       "4927e521-23d4-4b4c-83b6-f3b54e580c82",
-      "Root"
+      "plajtime-aux"
     ]
   ],
   "text_variables": {},
