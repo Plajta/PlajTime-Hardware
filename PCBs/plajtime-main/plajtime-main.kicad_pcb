@@ -5103,7 +5103,7 @@
 			(at 0 0.924601 90)
 			(size 0.1778 0.4064)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "USB_D-")
+			(net "USB_D+")
 			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "54bc2a92-42da-407b-bccb-c1cab2004a26")
@@ -5121,7 +5121,7 @@
 			(at 0.349999 0.924601 90)
 			(size 0.1778 0.4064)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "USB_D+")
+			(net "USB_D-")
 			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "8e7e77ac-2e3c-4cd6-8351-aca0b8f53b43")
@@ -5826,7 +5826,7 @@
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "USB_D+")
+			(net "USB_D-")
 			(pinfunction "D-_12")
 			(pintype "bidirectional")
 			(uuid "44ee1066-e9e5-40ee-9b4d-80485f654996")
@@ -5836,7 +5836,7 @@
 			(size 0.25 0.825)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "USB_D-")
+			(net "USB_D+")
 			(pinfunction "D+_13")
 			(pintype "bidirectional")
 			(uuid "9edb4a3e-f5b1-490e-8a2d-1da6fa6740c0")
@@ -8320,7 +8320,7 @@
 			(at 0 -2.95 135)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "ac1ca56e-53b7-4e9a-a73b-82bf4a9aec46")
+			(uuid "6003d9fc-3fb6-48b2-a934-b2367fa33d8e")
 			(effects
 				(font
 					(size 1 1)
@@ -8331,7 +8331,7 @@
 		(property "Value" "W25Q64JWUUIQ"
 			(at 0 2.95 135)
 			(layer "F.Fab")
-			(uuid "425e3d6e-4adc-4101-af4e-f659f8c09dbc")
+			(uuid "b56f4817-7b34-48d9-8eb3-1ec4cc4b92a9")
 			(effects
 				(font
 					(size 1 1)
@@ -8343,7 +8343,7 @@
 			(at 0 0 135)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f24ae6a3-1dfd-4844-88f4-2d90f0f2d3cd")
+			(uuid "b472ac62-fb7d-4d8d-94b1-8c759746bb69")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8355,7 +8355,7 @@
 			(at 0 0 135)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "25505cc3-00a6-4156-9570-8256b0b272d0")
+			(uuid "9547e515-7aca-43cb-8046-367bebbeecaf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16562,6 +16562,12 @@
 		(path "/e9b99e1c-be25-4eb8-9a46-8d22499abd3d")
 		(sheetname "/")
 		(sheetfile "plajtime-main.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -38794,27 +38800,11 @@
 		(uuid "fb3fcf77-ca5d-4655-816f-652f06a8c44d")
 	)
 	(segment
-		(start -13.475002 6.65)
-		(end -13.4575 6.667502)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "USB_D-")
-		(uuid "103da9f5-a899-4d3a-b6ef-b0912a1f917c")
-	)
-	(segment
-		(start -15.575398 6.65)
-		(end -13.475002 6.65)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "USB_D-")
-		(uuid "570e928c-3b3c-4742-8b43-08da1e460d0c")
-	)
-	(segment
 		(start -15.575399 6.300001)
 		(end -13.489999 6.300001)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "USB_D+")
+		(net "USB_D-")
 		(uuid "0e6c38da-38f8-4ea3-a241-4e794a2c8a48")
 	)
 	(segment
@@ -38822,8 +38812,24 @@
 		(end -13.4575 6.267502)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "USB_D+")
+		(net "USB_D-")
 		(uuid "2b440750-09e9-4d16-b7a9-1d409eb57388")
+	)
+	(segment
+		(start -13.475002 6.65)
+		(end -13.4575 6.667502)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "USB_D+")
+		(uuid "103da9f5-a899-4d3a-b6ef-b0912a1f917c")
+	)
+	(segment
+		(start -15.575398 6.65)
+		(end -13.475002 6.65)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "USB_D+")
+		(uuid "570e928c-3b3c-4742-8b43-08da1e460d0c")
 	)
 	(segment
 		(start -9.219994 4.9975)

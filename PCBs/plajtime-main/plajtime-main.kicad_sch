@@ -17046,6 +17046,30 @@
 			)
 		)
 	)
+	(global_label "USB_D-"
+		(shape input)
+		(at 361.95 203.2 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "13386f02-01c8-422d-9a3c-279e6d51dabd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 372.5552 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "SDA"
 		(shape input)
 		(at 212.09 257.81 180)
@@ -17067,6 +17091,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "USB_D+"
+		(shape input)
+		(at 288.29 250.19 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19f29709-baa0-4ade-8a0c-cc27d156f133")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 288.29 239.5848 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -17286,6 +17334,30 @@
 			)
 		)
 	)
+	(global_label "USB_D+"
+		(shape input)
+		(at 361.95 205.74 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6743f8d7-4116-4e44-b7b0-32842b18f969")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 372.5552 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "RP_SDA"
 		(shape input)
 		(at 140.97 92.71 0)
@@ -17454,30 +17526,6 @@
 			)
 		)
 	)
-	(global_label "USB_D+"
-		(shape input)
-		(at 290.83 250.19 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c557aec5-d2c1-41a3-9ba8-7c2923276103")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 290.83 239.5848 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "RP_SCL"
 		(shape input)
 		(at 168.91 254 180)
@@ -17526,54 +17574,6 @@
 			)
 		)
 	)
-	(global_label "USB_D-"
-		(shape input)
-		(at 361.95 205.74 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d5e5fc10-f4c2-42a7-8bf9-9985c1fbd8ea")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 372.5552 205.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "USB_D+"
-		(shape input)
-		(at 361.95 203.2 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d9ca71fc-8670-4804-b04f-bd696b892c5b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 372.5552 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "VSYS"
 		(shape input)
 		(at 76.2 187.96 0)
@@ -17587,30 +17587,6 @@
 		(uuid "de1b4248-6bdf-403b-9177-dc6ca3f48fde")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 83.7814 187.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "USB_D-"
-		(shape input)
-		(at 288.29 250.19 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e2fd3acb-0a8c-4f3f-8b5d-56261ffd43d1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 288.29 239.5848 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17667,6 +17643,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "USB_D-"
+		(shape input)
+		(at 290.83 250.19 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f7570a67-be54-462f-9355-0c0cb157917d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 290.83 239.5848 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
